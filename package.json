@@ -17,7 +17,7 @@
     "@distributed-systems/glob": "^2.0.1",
     "@rainbow-industries/rainbow-config": "^1.0.1",
     "logd": "^2.3.1",
-    "logd-console-transport": "^1.1.0"
+    "logd-console-transport": "^2.0.3"
   },
   "type": "module",
   "bin": {
